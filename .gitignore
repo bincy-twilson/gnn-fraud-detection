@@ -1,0 +1,25 @@
+# Virtual environment
+gnn-fraud/
+
+# Dataset (too large for GitHub)
+data/*.csv
+data/*.pt
+
+# Keep the output images
+!data/*.png
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
